@@ -11,7 +11,7 @@ permalink: /walkman/
 この動画で使った写真・映像と、調べる時に参考にした資料の一覧です。素材は、動画に出てくる順に並べています。
 
 - [使用した素材（165件）](#sozai)
-- [参考にした資料（197件）](#shiryo)
+- [参考にした資料（198件）](#shiryo)
 
 写真は切り抜き・トリミング・色の調整をして使っています。動画の中で「再現イメージ」と表示した場面の絵は、説明のために生成したもので、当時の写真ではありません。サムネイルの人物が手に持つ初代ウォークマンと最新機種も、生成した絵です。
 
@@ -396,6 +396,7 @@ permalink: /walkman/
 <li>週刊 デバイス・バイキング（AV Watch）<br><a href="https://av.watch.impress.co.jp/docs/20040702/dev075.htm">https://av.watch.impress.co.jp/docs/20040702/dev075.htm</a></li>
 <li>「HDDウォークマンは半年、1年でiPodを追い抜く」――ソニー・安藤社長 - ITmedia NEWS<br><a href="https://www.itmedia.co.jp/news/article/0407/02/1040702003/">https://www.itmedia.co.jp/news/article/0407/02/1040702003/</a></li>
 <li>iPod mini販売開始。Apple Store, Ginzaに1,500人の列（AV Watch）<br><a href="https://av.watch.impress.co.jp/docs/20040724/apple.htm">https://av.watch.impress.co.jp/docs/20040724/apple.htm</a></li>
+<li>「iPod nano」は日本人好み――米Apple幹部に聞く（2/2ページ） - ITmedia NEWS<br><a href="https://www.itmedia.co.jp/news/article/0509/08/1050908101/2">https://www.itmedia.co.jp/news/article/0509/08/1050908101/2</a></li>
 <li>ASCII.jp：『iPod mini』販売開始! 猛暑のなか“アップルストア銀座”に約1500人の列<br><a href="https://ascii.jp/elem/000/000/343/343661/">https://ascii.jp/elem/000/000/343/343661/</a></li>
 <li>週刊 デバイス・バイキング（AV Watch）<br><a href="https://av.watch.impress.co.jp/docs/20041203/dev095.htm">https://av.watch.impress.co.jp/docs/20041203/dev095.htm</a></li>
 <li>ソニー欧州幹部への取材（ロイター、Business Recorder掲載）<br><a href="https://www.brecorder.com/news/3084352/">https://www.brecorder.com/news/3084352/</a></li>
@@ -463,7 +464,7 @@ permalink: /walkman/
 
 ### お店・ブログ・使った人の声
 
-<ol start="173">
+<ol start="174">
 <li>カセットとMDは音楽で書いた手紙だった｜ヒロ(HG)<br><a href="https://note.com/hirohg/n/nc782a44ba2f4">https://note.com/hirohg/n/nc782a44ba2f4</a></li>
 <li>さよならMusic Unlimited。終了・失敗の原因7つを探る - くわしいレビューブログ<br><a href="https://sony-xperia-zl2-sol25.blogspot.com/2015/04/Music-Unlimited-Playstation-Music.html">https://sony-xperia-zl2-sol25.blogspot.com/2015/04/Music-Unlimited-Playstation-Music.html</a></li>
 <li>ウォークマンII SONY ステレオカセットプレーヤー WM-2（Butsuyoku Spirit）<br><a href="https://www.butsuyoku.net/legend/wm-2/">https://www.butsuyoku.net/legend/wm-2/</a></li>
