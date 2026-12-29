@@ -6,11 +6,11 @@ permalink: /walkman/
 
 # ウォークマンの全歴史 素材・出典一覧
 
-動画：[【完全解説】よくわかるウォークマンの47年史 1979〜2026【昭和・平成の企業保存版】](https://www.youtube.com/watch?v=G0_ZrulYIZ8)
+動画：[【完全解説】よくわかるウォークマンの47年史 1979〜2026【昭和・平成の企業保存版】](https://www.youtube.com/watch?v=dRApYHSIGQM)
 
 この動画で使った写真・映像と、調べる時に参考にした資料の一覧です。素材は、動画に出てくる順に並べています。
 
-- [使用した素材（165件）](#sozai)
+- [使用した素材（157件）](#sozai)
 - [参考にした資料（198件）](#shiryo)
 
 写真は切り抜き・トリミング・色の調整をして使っています。動画とnoteの記事で「再現イメージ」と表示した絵は、説明のために生成したもので、当時の写真ではありません。サムネイルの人物が手に持つ初代ウォークマンと最新機種も、生成した絵です。
@@ -32,23 +32,23 @@ permalink: /walkman/
 <li>オーディオの足跡<br><a href="https://audio-heritage.jp/AIWA/portable/hs-p2.html">https://audio-heritage.jp/AIWA/portable/hs-p2.html</a></li>
 <li>The Quantum Archive<br><a href="https://petervis.com/walkmans/sanyo-m-g12/sanyo-m-g12.html">https://petervis.com/walkmans/sanyo-m-g12/sanyo-m-g12.html</a></li>
 <li>ProhibitOnions（パブリックドメイン）<br><a href="https://commons.wikimedia.org/wiki/File:Panasonic_RQ-J20X_20070627.jpg">https://commons.wikimedia.org/wiki/File:Panasonic_RQ-J20X_20070627.jpg</a></li>
-<li>オーディオの足跡<br><a href="https://audio-heritage.jp/AIWA/portable/tp-s30.html">https://audio-heritage.jp/AIWA/portable/tp-s30.html</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/c1256767119">https://auctions.yahoo.co.jp/jp/auction/c1256767119</a></li>
 <li>Lcarsdata（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Panasonic_Stero_Cassette_Player_RQ-JA63.jpg">https://commons.wikimedia.org/wiki/File:Panasonic_Stero_Cassette_Player_RQ-JA63.jpg</a></li>
 <li>星空マニア（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Panasonic_RQ-JA160_RQ-P35_20121117.jpg">https://commons.wikimedia.org/wiki/File:Panasonic_RQ-JA160_RQ-P35_20121117.jpg</a></li>
 <li>ソニーショップくんこく<br><a href="https://kunkoku.jp/nwwm1m3-review.html">https://kunkoku.jp/nwwm1m3-review.html</a></li>
 <li>Alexander Svensson（<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg">https://commons.wikimedia.org/wiki/File:Original_Sony_TPS-L2_Walkman.jpg</a></li>
 <li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m30979398793">https://jp.mercari.com/item/m30979398793</a></li>
-<li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m15376486669">https://jp.mercari.com/item/m15376486669</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/h1256584925">https://auctions.yahoo.co.jp/jp/auction/h1256584925</a></li>
 <li>1001 Hi-Fi<br><a href="https://www.1001hifi.info/2025/01/sony-wm-20-1983-worlds-smallest-and.html">https://www.1001hifi.info/2025/01/sony-wm-20-1983-worlds-smallest-and.html</a></li>
 <li>Sailko（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Sony,_walkman,_1979.jpg">https://commons.wikimedia.org/wiki/File:Sony,_walkman,_1979.jpg</a></li>
-<li>Josh Dionne; Joshua Dionne（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-1">https://www.minidisc.wiki/equipment/sony/portable/mz-1</a></li>
+<li>Josh Dionne（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-1">https://www.minidisc.wiki/equipment/sony/portable/mz-1</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20060525/sony1.htm">https://av.watch.impress.co.jp/docs/20060525/sony1.htm</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/archive/NW-Z1000_series/">https://www.sony.jp/walkman/products/archive/NW-Z1000_series/</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/archive/NW-S640_series/feature_1.html">https://www.sony.jp/walkman/products/archive/NW-S640_series/feature_1.html</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/NW-WM1Z/feature_3.html">https://www.sony.jp/walkman/products/NW-WM1Z/feature_3.html</a></li>
 <li>Oprot（<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:NW-MS7_shot_two.jpg">https://commons.wikimedia.org/wiki/File:NW-MS7_shot_two.jpg</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/news/315807.html">https://av.watch.impress.co.jp/docs/news/315807.html</a></li>
-<li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m56417260571">https://jp.mercari.com/item/m56417260571</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/1256269268">https://auctions.yahoo.co.jp/jp/auction/1256269268</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://page.auctions.yahoo.co.jp/jp/auction/g1244785792">https://page.auctions.yahoo.co.jp/jp/auction/g1244785792</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20040702/dev075.htm">https://av.watch.impress.co.jp/docs/20040702/dev075.htm</a></li>
 <li>PHILE WEB<br><a href="https://www.phileweb.com/review/article/202610/16/6689.html">https://www.phileweb.com/review/article/202610/16/6689.html</a></li>
@@ -69,10 +69,10 @@ permalink: /walkman/
 <li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m39837677371">https://jp.mercari.com/item/m39837677371</a></li>
 <li>日経ビジネス<br><a href="https://business.nikkei.com/atcl/interview/16/031800001/052700007/">https://business.nikkei.com/atcl/interview/16/031800001/052700007/</a></li>
 <li>Binarysequence（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Sony_D50_Discman_Front.JPG">https://commons.wikimedia.org/wiki/File:Sony_D50_Discman_Front.JPG</a></li>
-<li>盛田昭夫公式サイト<br><a href="https://akiomorita.com/">https://akiomorita.com/</a></li>
+<li>Avelino Ginjo／Arquivo Público do Estado de São Paulo（パブリックドメイン）<br><a href="https://commons.wikimedia.org/wiki/File:Akio_Morita_e_Laudo_Natel_(1972).jpg">https://commons.wikimedia.org/wiki/File:Akio_Morita_e_Laudo_Natel_(1972).jpg</a></li>
 <li>NPO法人PLAT<br><a href="https://npo-plat.org/kuroki-yasuo.html">https://npo-plat.org/kuroki-yasuo.html</a></li>
 <li>Raimond Spekking（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Sony_HF_90_Tyoe_I-4947.jpg">https://commons.wikimedia.org/wiki/File:Sony_HF_90_Tyoe_I-4947.jpg</a></li>
-<li>Dave Jones (eevblog)（<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）<br><a href="https://www.flickr.com/photos/eevblog/18639086286/">https://www.flickr.com/photos/eevblog/18639086286/</a></li>
+<li>Dave Jones（<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）<br><a href="https://www.flickr.com/photos/eevblog/18639086286/">https://www.flickr.com/photos/eevblog/18639086286/</a></li>
 <li>AV Watch 2004年7月1日<br><a href="https://av.watch.impress.co.jp/docs/20040701/sony3.htm">https://av.watch.impress.co.jp/docs/20040701/sony3.htm</a></li>
 <li>発明協会 高篠静雄氏インタビュー<br><a href="https://koueki.jiii.or.jp/innovation100/interview03.php">https://koueki.jiii.or.jp/innovation100/interview03.php</a></li>
 <li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m38680532228">https://jp.mercari.com/item/m38680532228</a></li>
@@ -80,10 +80,9 @@ permalink: /walkman/
 <li>映画『スーパーマン』日本版ポスター（IMP Awards）<br><a href="https://www.impawards.com/1978/superman_ver3.html">https://www.impawards.com/1978/superman_ver3.html</a></li>
 <li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m56946454242">https://jp.mercari.com/item/m56946454242</a></li>
 <li>昭和ノスタルジー<br><a href="https://showa-nostalgie.com/walkman_sony">https://showa-nostalgie.com/walkman_sony</a></li>
-<li>Ginza Sony Park<br><a href="https://www.ginzasonypark.com/archive/sonybuilding/">https://www.ginzasonypark.com/archive/sonybuilding/</a></li>
+<li>Simone Urbinati（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Sony_Building_Japan_2006_-_Tokyo_-_Ginza.JPG">https://commons.wikimedia.org/wiki/File:Sony_Building_Japan_2006_-_Tokyo_-_Ginza.JPG</a></li>
 <li>東京都<br><a href="https://www.koho.metro.tokyo.lg.jp/PHOTO/contents/sp1/category/003.html">https://www.koho.metro.tokyo.lg.jp/PHOTO/contents/sp1/category/003.html</a></li>
 <li>『明星』（集英社）<br><a href="https://x.com/josephine_1214/status/1542749710808559617">https://x.com/josephine_1214/status/1542749710808559617</a></li>
-<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/o1226967991">https://auctions.yahoo.co.jp/jp/auction/o1226967991</a></li>
 <li>『明星』（集英社）<br><a href="https://x.com/xrnsw0631/status/1542647439106383872">https://x.com/xrnsw0631/status/1542647439106383872</a></li>
 <li>Business Insider Japan<br><a href="https://www.businessinsider.jp/post-193742">https://www.businessinsider.jp/post-193742</a></li>
 <li>Oxford English Dictionary<br><a href="https://www.oed.com/dictionary/walkman_n">https://www.oed.com/dictionary/walkman_n</a></li>
@@ -91,43 +90,42 @@ permalink: /walkman/
 
 ### 2　カセットケースを目指した小型化競争（1980〜1985年）
 
-<ol start="59">
-<li>オーディオの足跡<br><a href="https://audio-heritage.jp/AIWA/portable/hs-f1.html">https://audio-heritage.jp/AIWA/portable/hs-f1.html</a></li>
+<ol start="58">
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/u1254922214">https://auctions.yahoo.co.jp/jp/auction/u1254922214</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://page.auctions.yahoo.co.jp/jp/auction/c1253577492">https://page.auctions.yahoo.co.jp/jp/auction/c1253577492</a></li>
 <li>まちろブログ<br><a href="https://machirosan.com/walkman-hideki-july-1/">https://machirosan.com/walkman-hideki-july-1/</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://page.auctions.yahoo.co.jp/jp/auction/m1255286839">https://page.auctions.yahoo.co.jp/jp/auction/m1255286839</a></li>
-<li>日刊SPA!<br><a href="https://nikkan-spa.jp/1354302/3">https://nikkan-spa.jp/1354302/3</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://page.auctions.yahoo.co.jp/jp/auction/w1255573590">https://page.auctions.yahoo.co.jp/jp/auction/w1255573590</a></li>
 <li>国立科学博物館 技術の系統化調査報告（原図：ソニー『ウォークマン10周年記念誌』1989年）<br><a href="https://sts.kahaku.go.jp/albums/abm.php?d=3277&amp;f=abm00011053.pdf">https://sts.kahaku.go.jp/albums/abm.php?d=3277&amp;f=abm00011053.pdf</a></li>
+<li>国立科学博物館 技術の系統化調査報告（原図：ソニー『テープレコーダーの基礎』1985年）<br><a href="https://sts.kahaku.go.jp/albums/abm.php?d=3277&amp;f=abm00011053.pdf">https://sts.kahaku.go.jp/albums/abm.php?d=3277&amp;f=abm00011053.pdf</a></li>
 <li>国立科学博物館 技術の系統化調査報告（図版提供：ソニー）<br><a href="https://sts.kahaku.go.jp/albums/abm.php?d=3277&amp;f=abm00011053.pdf&amp;n=073.pdf">https://sts.kahaku.go.jp/albums/abm.php?d=3277&amp;f=abm00011053.pdf&amp;n=073.pdf</a></li>
-<li>ソニー<br><a href="https://www.sony.com/ja/SonyInfo/CorporateInfo/History/sonyhistory-e.html">https://www.sony.com/ja/SonyInfo/CorporateInfo/History/sonyhistory-e.html</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/h1224522546">https://auctions.yahoo.co.jp/jp/auction/h1224522546</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/w1253306829">https://auctions.yahoo.co.jp/jp/auction/w1253306829</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%AC%E3%83%A0%E5%9E%8B%E5%85%85%E9%9B%BB%E6%B1%A0+SONY">https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=ガム型充電池+SONY</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/s1249515523">https://auctions.yahoo.co.jp/jp/auction/s1249515523</a></li>
-<li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m91385522360">https://jp.mercari.com/item/m91385522360</a></li>
-<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/c1238113527">https://auctions.yahoo.co.jp/jp/auction/c1238113527</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/g1253977071">https://auctions.yahoo.co.jp/jp/auction/g1253977071</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/f1202475126">https://auctions.yahoo.co.jp/jp/auction/f1202475126</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/d1250682548">https://auctions.yahoo.co.jp/jp/auction/d1250682548</a></li>
 <li>Yoshikazu TAKADA（<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:First_Walkman_1979_(31011124386).jpg">https://commons.wikimedia.org/wiki/File:First_Walkman_1979_(31011124386).jpg</a></li>
 </ol>
 
 ### 3　デジタル革命（1982〜1984年）
 
-<ol start="75">
+<ol start="74">
 <li>DutchAudioClassics<br><a href="https://dutchaudioclassics.nl/The-six-meetings-Philips-Sony-1979-1980-The-Start-of-Digital-Audio/">https://dutchaudioclassics.nl/The-six-meetings-Philips-Sony-1979-1980-The-Start-of-Digital-Audio/</a></li>
 <li>Helix118（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Compact-Disc-Underside.jpg">https://commons.wikimedia.org/wiki/File:Compact-Disc-Underside.jpg</a></li>
 <li>日経ビジネス<br><a href="https://business.nikkei.com/atcl/interview/16/031800001/053000009/">https://business.nikkei.com/atcl/interview/16/031800001/053000009/</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/w1251550450">https://auctions.yahoo.co.jp/jp/auction/w1251550450</a></li>
 <li>Museo nazionale scienza e tecnologia Milano（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Sony-101_lettore-CD_Museo_scienza_tecnologia_Milano_08733.jpg">https://commons.wikimedia.org/wiki/File:Sony-101_lettore-CD_Museo_scienza_tecnologia_Milano_08733.jpg</a></li>
-<li>Yahoo!オークション出品写真<br><a href="https://page.auctions.yahoo.co.jp/jp/auction/b1246218975">https://page.auctions.yahoo.co.jp/jp/auction/b1246218975</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/n1211487717">https://auctions.yahoo.co.jp/jp/auction/n1211487717</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/f1256739127">https://auctions.yahoo.co.jp/jp/auction/f1256739127</a></li>
 <li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/l1253100012">https://auctions.yahoo.co.jp/jp/auction/l1253100012</a></li>
 <li>8joKeaton（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:RentalCD.jpg">https://commons.wikimedia.org/wiki/File:RentalCD.jpg</a></li>
 </ol>
 
 ### 4　CDが売れても手放せなかったカセットテープ（1990年代）
 
-<ol start="84">
-<li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m93295997562">https://jp.mercari.com/item/m93295997562</a></li>
+<ol start="83">
 <li>TBS「COUNT DOWN TV」<br><a href="https://www.youtube.com/watch?v=C3rDlactvec">https://www.youtube.com/watch?v=C3rDlactvec</a></li>
 <li>TBS「CDTV」<br><a href="https://web.archive.org/web/19980113005715/http://www2.tbs.co.jp/cdtv/1996/total1996-j.html">https://web.archive.org/web/19980113005715/http://www2.tbs.co.jp/cdtv/1996/total1996-j.html</a></li>
 <li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m52827013277">https://jp.mercari.com/item/m52827013277</a></li>
@@ -136,25 +134,23 @@ permalink: /walkman/
 
 ### 5　カセットとCDのいいとこ取り（1991〜1996年）
 
-<ol start="89">
+<ol start="87">
 <li>hystiff（<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:SONY_MiniDisc.jpg">https://commons.wikimedia.org/wiki/File:SONY_MiniDisc.jpg</a></li>
-<li>Josh Dionne; Joshua Dionne（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-e3">https://www.minidisc.wiki/equipment/sony/portable/mz-e3</a></li>
+<li>Yahoo!オークション出品写真<br><a href="https://auctions.yahoo.co.jp/jp/auction/p1227486765">https://auctions.yahoo.co.jp/jp/auction/p1227486765</a></li>
 <li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m75672551462">https://jp.mercari.com/item/m75672551462</a></li>
 <li>MiniDisc Wiki（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-e50">https://www.minidisc.wiki/equipment/sony/portable/mz-e50</a></li>
 <li>Ippukucho（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Walkman_MZ-E35_RemoteController.JPG">https://commons.wikimedia.org/wiki/File:Walkman_MZ-E35_RemoteController.JPG</a></li>
-<li>メルカリ出品写真<br><a href="https://jp.mercari.com/item/m92716426943">https://jp.mercari.com/item/m92716426943</a></li>
 <li>ThisDoesNotComp（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Sony_VAIO_PCG-505.jpg">https://commons.wikimedia.org/wiki/File:Sony_VAIO_PCG-505.jpg</a></li>
 </ol>
 
 ### 6　iPodに先駆けたウォークマンの弱点（1999〜2001年）
 
-<ol start="96">
-<li>INTERNET Watch<br><a href="https://internet.watch.impress.co.jp/www/article/1999/1201/mm.htm">https://internet.watch.impress.co.jp/www/article/1999/1201/mm.htm</a></li>
-<li>AV Watch<br><a href="https://www.watch.impress.co.jp/mobile/column/stapa/2000/01/31/">https://www.watch.impress.co.jp/mobile/column/stapa/2000/01/31/</a></li>
+<ol start="93">
 <li>テクノエッジ<br><a href="https://www.techno-edge.net/article/2023/03/15/1019.html">https://www.techno-edge.net/article/2023/03/15/1019.html</a></li>
 <li>Steve Hodgson（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPod_(54750592069).jpg">https://commons.wikimedia.org/wiki/File:IPod_(54750592069).jpg</a></li>
 <li>INTERNET Watch<br><a href="https://internet.watch.impress.co.jp/www/article/2000/0204/bitm.htm">https://internet.watch.impress.co.jp/www/article/2000/0204/bitm.htm</a></li>
 <li>MiniDisc Wiki（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-r900">https://www.minidisc.wiki/equipment/sony/portable/mz-r900</a></li>
+<li>AV Watch<br><a href="https://www.watch.impress.co.jp/mobile/column/stapa/2000/01/31/">https://www.watch.impress.co.jp/mobile/column/stapa/2000/01/31/</a></li>
 <li>Joi Ito（<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:ShigeoMaruyamaJI1.jpg">https://commons.wikimedia.org/wiki/File:ShigeoMaruyamaJI1.jpg</a></li>
 <li>Evan-Amos（パブリックドメイン）<br><a href="https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg">https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20020107/dal40.htm">https://av.watch.impress.co.jp/docs/20020107/dal40.htm</a></li>
@@ -162,9 +158,7 @@ permalink: /walkman/
 
 ### 7　「全部持ち歩く」という黒船iPod（2001〜2005年）
 
-<ol start="105">
-<li>Susan Ragan / Reuters<br><a href="https://www.dailymaverick.co.za/article/2011-10-24-a-decade-in-the-key-of-ipod-major/">https://www.dailymaverick.co.za/article/2011-10-24-a-decade-in-the-key-of-ipod-major/</a></li>
-<li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20011024/apple1.htm">https://av.watch.impress.co.jp/docs/20011024/apple1.htm</a></li>
+<ol start="101">
 <li>ソニー（広報note）<br><a href="https://note.com/sonycorporation/n/nf540c9a91112">https://note.com/sonycorporation/n/nf540c9a91112</a></li>
 <li>ASCII.jp<br><a href="https://ascii.jp/elem/000/000/343/343661/">https://ascii.jp/elem/000/000/343/343661/</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20051125/dev137.htm">https://av.watch.impress.co.jp/docs/20051125/dev137.htm</a></li>
@@ -174,7 +168,7 @@ permalink: /walkman/
 
 ### 8　香水瓶の逆襲（2005年）
 
-<ol start="112">
+<ol start="106">
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20050804/apple1.htm">https://av.watch.impress.co.jp/docs/20050804/apple1.htm</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20051202/sony.htm">https://av.watch.impress.co.jp/docs/20051202/sony.htm</a></li>
 <li>Dillan Payne（<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPod_Nano_First-gen_(2017-06-11).jpg">https://commons.wikimedia.org/wiki/File:IPod_Nano_First-gen_(2017-06-11).jpg</a></li>
@@ -182,15 +176,14 @@ permalink: /walkman/
 
 ### 9　iPodを倒すはずだったソニーの切り札（2005〜2008年）
 
-<ol start="115">
+<ol start="109">
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20060602/dev151.htm">https://av.watch.impress.co.jp/docs/20060602/dev151.htm</a></li>
-<li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20040113/victor.htm">https://av.watch.impress.co.jp/docs/20040113/victor.htm</a></li>
 </ol>
 
 ### 10　ウォークマンを知らない世代（2008〜2009年）
 
-<ol start="117">
-<li>ソニー、S630FKの使用例<br><a href="https://www.sony.jp/walkman/products/archive/NW-S630FK_series/feature_1.html">https://www.sony.jp/walkman/products/archive/NW-S630FK_series/feature_1.html</a></li>
+<ol start="110">
+<li>ソニー S630FKの使用例<br><a href="https://www.sony.jp/walkman/products/archive/NW-S630FK_series/feature_1.html">https://www.sony.jp/walkman/products/archive/NW-S630FK_series/feature_1.html</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20081202/sony.htm">https://av.watch.impress.co.jp/docs/20081202/sony.htm</a></li>
 <li>House（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPods_2010.svg">https://commons.wikimedia.org/wiki/File:IPods_2010.svg</a></li>
 <li>Lubyanka（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPod-Nano-5G-front-back.png">https://commons.wikimedia.org/wiki/File:IPod-Nano-5G-front-back.png</a></li>
@@ -198,14 +191,14 @@ permalink: /walkman/
 
 ### 11　親を説得するウォークマン（2009〜2012年）
 
-<ol start="121">
+<ol start="114">
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/archive/NW-E050_series/">https://www.sony.jp/walkman/products/archive/NW-E050_series/</a></li>
 <li>BCN＋R<br><a href="https://www.bcnretail.com/news/detail/120125_21902.html">https://www.bcnretail.com/news/detail/120125_21902.html</a></li>
 </ol>
 
 ### 12　試合に勝って勝負に負けたウォークマン（2012年〜）
 
-<ol start="123">
+<ol start="116">
 <li>Zach Vega（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPhone4SWhite_no_shadow.png">https://commons.wikimedia.org/wiki/File:IPhone4SWhite_no_shadow.png</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/series/ce/441297.html">https://av.watch.impress.co.jp/docs/series/ce/441297.html</a></li>
 <li>Evan-Amos（<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Nintendo-DSi-Bl-Open.jpg">https://commons.wikimedia.org/wiki/File:Nintendo-DSi-Bl-Open.jpg</a></li>
@@ -213,29 +206,29 @@ permalink: /walkman/
 <li>Blake Patterson（<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Steve_Jobs_presents_iPhone.jpg">https://commons.wikimedia.org/wiki/File:Steve_Jobs_presents_iPhone.jpg</a></li>
 <li>Rafael Fernandez（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPhone_1st_Gen.svg">https://commons.wikimedia.org/wiki/File:IPhone_1st_Gen.svg</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/20080711/sb.htm">https://av.watch.impress.co.jp/docs/20080711/sb.htm</a></li>
-<li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/news/709552.html">https://av.watch.impress.co.jp/docs/news/709552.html</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/archive/NW-M500_series/">https://www.sony.jp/walkman/products/archive/NW-M500_series/</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/review/review/627131.html">https://av.watch.impress.co.jp/docs/review/review/627131.html</a></li>
+<li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/news/709552.html">https://av.watch.impress.co.jp/docs/news/709552.html</a></li>
 <li>AV Watch<br><a href="https://k-tai.watch.impress.co.jp/docs/news/20150611_706455.html">https://k-tai.watch.impress.co.jp/docs/news/20150611_706455.html</a></li>
 <li>Steelsofliquid（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:IPod_Touch_7th_generation_1.jpg">https://commons.wikimedia.org/wiki/File:IPod_Touch_7th_generation_1.jpg</a></li>
-<li>マイナビニュース<br><a href="https://news.mynavi.jp/article/20191016-910241/">https://news.mynavi.jp/article/20191016-910241/</a></li>
 </ol>
 
 ### 13　敗戦後の狂気（2013年〜）
 
-<ol start="136">
+<ol start="128">
 <li>ソニー<br><a href="https://www.sony.jp/feature/products/music/261127/">https://www.sony.jp/feature/products/music/261127/</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/archive/NW-ZX1/feature_2.html">https://www.sony.jp/walkman/products/archive/NW-ZX1/feature_2.html</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/special/zx1_interview/contents/interview04.html">https://www.sony.jp/walkman/special/zx1_interview/contents/interview04.html</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/walkman/products/archive/NW-ZX1/feature_3.html">https://www.sony.jp/walkman/products/archive/NW-ZX1/feature_3.html</a></li>
 <li>ソニーショップくんこく<br><a href="https://kunkoku.jp/?p=8532">https://kunkoku.jp/?p=8532</a></li>
 <li>cellanr（<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:Kazuo_Hirai,_Sony_President_-_Mobile_World_Congress_2013_in_Barcelona.jpg">https://commons.wikimedia.org/wiki/File:Kazuo_Hirai,_Sony_President_-_Mobile_World_Congress_2013_in_Barcelona.jpg</a></li>
+<li>マイナビニュース<br><a href="https://news.mynavi.jp/article/20191016-910241/">https://news.mynavi.jp/article/20191016-910241/</a></li>
 <li>PHILE WEB<br><a href="https://www.phileweb.com/review/article/202610/16/6689_3.html">https://www.phileweb.com/review/article/202610/16/6689_3.html</a></li>
 </ol>
 
 ### 14　それでもウォークマンを愛する人達（2010年代〜）
 
-<ol start="143">
+<ol start="136">
 <li>4Gamer.net<br><a href="https://www.4gamer.net/games/092/G009283/20100407050/screenshot.html">https://www.4gamer.net/games/092/G009283/20100407050/screenshot.html</a></li>
 <li>KONAMI<br><a href="https://www.youtube.com/watch?v=vou1W1KSqSA&amp;t=356s">https://www.youtube.com/watch?v=vou1W1KSqSA&amp;t=356s</a></li>
 <li>KONAMI<br><a href="https://www.youtube.com/watch?v=vou1W1KSqSA&amp;t=405s">https://www.youtube.com/watch?v=vou1W1KSqSA&amp;t=405s</a></li>
@@ -252,18 +245,19 @@ permalink: /walkman/
 
 ### 好きな音楽を、いつでもどこでも聴きたい
 
-<ol start="155">
+<ol start="148">
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/review/review/619553.html">https://av.watch.impress.co.jp/docs/review/review/619553.html</a></li>
-<li>PHILE WEB<br><a href="https://www.phileweb.com/review/article/201609/23/2235.html">https://www.phileweb.com/review/article/201609/23/2235.html</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/CorporateCruise/Press/201501/15-0115/">https://www.sony.jp/CorporateCruise/Press/201501/15-0115/</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/feature/products/220209/">https://www.sony.jp/feature/products/220209/</a></li>
 <li>AV Watch<br><a href="https://av.watch.impress.co.jp/docs/news/401936.html">https://av.watch.impress.co.jp/docs/news/401936.html</a></li>
 <li>ソニー<br><a href="https://www.sony.jp/CorporateCruise/Press/202610/26-1016/">https://www.sony.jp/CorporateCruise/Press/202610/26-1016/</a></li>
 </ol>
 
+
+
 ### サムネイル
 
-<ol start="161">
+<ol start="153">
 <li>ソニー：NW-E507・D-E01・NW-S750K<br><a href="https://www.sony.jp/">https://www.sony.jp/</a></li>
 <li>nagi usano（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:100.80.60.展_Ginza_Sony_Park_(55306050701).jpg">https://commons.wikimedia.org/wiki/File:100.80.60.展_Ginza_Sony_Park_(55306050701).jpg</a></li>
 <li>MiniDisc Wiki（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-r900">https://www.minidisc.wiki/equipment/sony/portable/mz-r900</a></li>
@@ -495,3 +489,5 @@ permalink: /walkman/
 <li>NW-WM1ZM2ユーザーが「NW-WM1ZM3」と「NW-WM1AM3」を試聴してきた話｜アルジャーノン<br><a href="https://note.com/algernon_lab/n/nf185ca964499">https://note.com/algernon_lab/n/nf185ca964499</a></li>
 <li>最新ウォークマンの記事（トモノカメラブログ）<br><a href="https://mossariweb.net/2026/12/45059/">https://mossariweb.net/2026/12/45059/</a></li>
 </ol>
+
+<!-- 2b2dc10d41d8 -->
