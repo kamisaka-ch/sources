@@ -10,7 +10,7 @@ permalink: /walkman/
 
 この動画で使った写真・映像と、調べる時に参考にした資料の一覧です。素材は、動画に出てくる順に並べています。
 
-- [使用した素材（157件）](#sozai)
+- [使用した素材（161件）](#sozai)
 - [参考にした資料（198件）](#shiryo)
 
 写真は切り抜き・トリミング・色の調整をして使っています。動画とnoteの記事で「再現イメージ」と表示した絵は、説明のために生成したもので、当時の写真ではありません。サムネイルの人物が手に持つ初代ウォークマンと最新機種も、生成した絵です。
@@ -255,9 +255,18 @@ permalink: /walkman/
 
 
 
-### サムネイル
+### エンディングの映像
 
 <ol start="153">
+<li>月：NASA's Scientific Visualization Studio<br><a href="https://svs.gsfc.nasa.gov/4720/">https://svs.gsfc.nasa.gov/4720/</a></li>
+<li>国土交通省 PLATEAUウェブサイトのデータを加工して作成<br><a href="https://www.mlit.go.jp/plateau/">https://www.mlit.go.jp/plateau/</a></li>
+<li>国土地理院ウェブサイト（地理院タイル）を加工して作成<br><a href="https://maps.gsi.go.jp/development/ichiran.html">https://maps.gsi.go.jp/development/ichiran.html</a></li>
+<li>地下鉄の駅と豊平川の位置：© OpenStreetMap contributors（ODbL）<br><a href="https://www.openstreetmap.org/copyright">https://www.openstreetmap.org/copyright</a></li>
+</ol>
+
+### サムネイル
+
+<ol start="157">
 <li>ソニー：NW-E507・D-E01・NW-S750K<br><a href="https://www.sony.jp/">https://www.sony.jp/</a></li>
 <li>nagi usano（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://commons.wikimedia.org/wiki/File:100.80.60.展_Ginza_Sony_Park_(55306050701).jpg">https://commons.wikimedia.org/wiki/File:100.80.60.展_Ginza_Sony_Park_(55306050701).jpg</a></li>
 <li>MiniDisc Wiki（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）<br><a href="https://www.minidisc.wiki/equipment/sony/portable/mz-r900">https://www.minidisc.wiki/equipment/sony/portable/mz-r900</a></li>
@@ -490,4 +499,4 @@ permalink: /walkman/
 <li>最新ウォークマンの記事（トモノカメラブログ）<br><a href="https://mossariweb.net/2026/12/45059/">https://mossariweb.net/2026/12/45059/</a></li>
 </ol>
 
-<!-- 2b2dc10d41d8 -->
+<!-- cbb091ee0f7a -->
